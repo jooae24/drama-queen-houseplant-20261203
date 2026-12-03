@@ -19,6 +19,10 @@ if (ENTRY.trim() !== ENTRY) {
 }
 // A doubled space reads as a typo, not drama.
 if (/  /.test(ENTRY)) throw new Error("entry has a doubled space");
+// The brief weighs stakes first: betrayal, doom, dignity or accusation.
+if (!/promised|lies|will|betray/i.test(ENTRY)) {
+  throw new Error("entry should raise the stakes (betrayal, doom, dignity)");
+}
 if (!/sunlight|water/i.test(ENTRY) && !/leaves/i.test(ENTRY)) {
   // The brief demands a neglected houseplant's complaint: the neglect must show.
   throw new Error("entry should read as a neglected houseplant's complaint");
