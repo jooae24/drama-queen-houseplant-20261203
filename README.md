@@ -12,6 +12,8 @@ The program validates the line against the 140-character limit and writes it to 
 
 Three self-written variants were compared pairwise against the judge brief (on-subject neglect, high stakes through betrayal, real laugh, one clear voice, fresh angle). The "plant parent" variant ("Day seven: the soil is dust, my leaves are paperwork, and you still call yourself a plant parent") lost on freshness — plant-parent is a familiar joke — and the survived-your-vacation variant was dramatic but had no turn at the end; the windowsill-of-lies line won on betrayal plus the absurd-precision turn of a will written in dead leaves.
 
+A second pass added a stakes guard to main.ts so the complaint keeps betrayal in it.
+
 ## Run it
 
 ```sh
